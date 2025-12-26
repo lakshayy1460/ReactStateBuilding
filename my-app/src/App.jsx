@@ -7,7 +7,8 @@ function App() {
 
   return (
     <div>
-       <Card name={name} setName={setName}/>
+       <Card title="Card 1" name={name} setName={setName}/>
+       <Card title="Card 2" name={name} setName={setName}/>
        <p> I am inside parent tag and my name is: {name} </p>
     </div>
   )

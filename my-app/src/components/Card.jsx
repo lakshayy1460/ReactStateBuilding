@@ -4,7 +4,7 @@ function Card(props) {
   return (
     <div>
         <input type='text' onChange ={(e) => props.setName(e.target.value)}/>
-        <p> name: {props.name} </p>
+        <p> name inside {props.title}: {props.name} </p>
     </div>
   )
 }
